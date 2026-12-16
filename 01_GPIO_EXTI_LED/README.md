@@ -4,7 +4,7 @@
 ## 🛠 开发环境
 - **硬件平台**：STM32F103C8T6 (波特律动开发板)
 - **软件环境**：STM32CubeIDE / STM32CubeMX
-- **调试工具**：板载 DAP-Link (SWD模式)
+- **调试工具**：ST-LINK V2 (SWD模式)
 
 ##  目录结构
 - `01_GPIO_EXTI_LED`：外部中断 (EXTI) 练习。
