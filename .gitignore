@@ -16,3 +16,9 @@ Release/
 
 # debug config (personal)
 *.launch
+
+# BadApple generated frames (from ffmpeg)
+*.raw
+__pycache__/
+*.pyc
+*.bak
